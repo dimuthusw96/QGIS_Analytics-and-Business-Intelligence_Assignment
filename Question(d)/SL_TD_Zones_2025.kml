@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>earth_sl_stda</name>
+	<gx:CascadingStyle kml:id="__managed_style_06BA435BF43C67D81327">
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1D47AF034D3C67D81326">
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0A90B1707D3C67D81326">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1D47AF034D3C67D81326</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_06BA435BF43C67D81327</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="03E492F1043C67D6C0E8">
+		<name>Kuchchaveli_zone</name>
+		<description><![CDATA[<div><code>District: Trincomalee</code><br></div>]]></description>
+		<LookAt>
+			<longitude>81.11705700611333</longitude>
+			<latitude>8.79332525143073</latitude>
+			<altitude>6.678557155758293</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1361.686002015194</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0A90B1707D3C67D81326</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						81.1196914695344,8.792442350706605,0 81.11922495163495,8.791835365037967,0 81.12034801230119,8.790955789228768,0 81.12141646696408,8.790065474002855,0 81.122197804198,8.790727744861004,0 81.12266591780669,8.791752637872706,0 81.12187251742,8.792021012658402,0 81.1196914695344,8.792442350706605,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="0EDB04E93A3C67DB253E">
+		<name>Kalpitiya_Zone</name>
+		<description><![CDATA[<div>District: Puttalam<br></div>]]></description>
+		<LookAt>
+			<longitude>79.75515833303443</longitude>
+			<latitude>8.231352583268636</latitude>
+			<altitude>5.550758282022801</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>47598.51783414837</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0A90B1707D3C67D81326</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						79.74361191395361,8.272058586017808,0 79.73928318369633,8.252061956095698,0 79.73639732380322,8.240921433824676,0 79.72571893452522,8.227495214930567,0 79.70955562400663,8.223208789865213,0 79.69541196538476,8.216922002068328,0 79.69281444475291,8.208636854453783,0 79.69483629599128,8.19063896001324,0 79.70205351212242,8.168355519411419,0 79.70580516128449,8.147210261434031,0 79.70493865987829,8.132348695807236,0 79.72802910178103,8.130353849108211,0 79.73004968156279,8.145500872517445,0 79.72254631303173,8.167502976560922,0 79.71100099279226,8.188357160425793,0 79.71446375822373,8.208640798787686,0 79.73870736598208,8.220640446925557,0 79.7516948658043,8.234066203002465,0 79.77189299134605,8.246343365434946,0 79.77479277764186,8.26949834692403,0 79.74361191395361,8.272058586017808,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="0BE592C06A3C67DEA88C">
+		<name>Dedduwa_Zone</name>
+		<description><![CDATA[<div>District: Galle<br></div>]]></description>
+		<LookAt>
+			<longitude>80.02997592445433</longitude>
+			<latitude>6.413485889804994</latitude>
+			<altitude>1.592760386887453</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>6347.31278333813</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0A90B1707D3C67D81326</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						80.02653465097636,6.42501678661226,0 80.02431170790317,6.424104413674907,0 80.02507288101476,6.421650743183254,0 80.02553914997962,6.420004276418047,0 80.02629898691289,6.416816255804771,0 80.0232679516898,6.414266720367484,0 80.01933027718876,6.412591508853489,0 80.02096374173998,6.410608512068637,0 80.02493055583899,6.407921253830041,0 80.03074199515557,6.407528845953156,0 80.03660720772967,6.410609942884873,0 80.03668389952314,6.414609539656138,0 80.03564457517471,6.41826259398241,0 80.03364885767638,6.42224940078451,0 80.02867351905269,6.424772294988328,0 80.02653465097636,6.42501678661226,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="0EC4B6DEAB3C67E0FCDF">
+		<name>Pasikudah_Zone</name>
+		<description><![CDATA[<div>District: Batticaloa<br></div>]]></description>
+		<LookAt>
+			<longitude>81.5573048971697</longitude>
+			<latitude>7.922301603671071</latitude>
+			<altitude>8.697210429463416</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>7395.67824916332</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0A90B1707D3C67D81326</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						81.56102965158969,7.935107664082333,0 81.55918978040992,7.932658917477015,0 81.55856205323758,7.93172531843181,0 81.55873880580953,7.930445529950774,0 81.55941117190142,7.929336763178902,0 81.56057562116374,7.927249547611539,0 81.56209784355831,7.924808261374803,0 81.56335377938845,7.92347759937187,0 81.56514798269077,7.922101777936166,0 81.56680504227019,7.920370768552234,0 81.56720928146616,7.919615966393811,0 81.56617677339985,7.919039567711843,0 81.5659052241774,7.917620864526991,0 81.56666794153219,7.916466540341872,0 81.56748055442098,7.91593014720126,0 81.56981264393147,7.918327331813257,0 81.57250540762847,7.918948248018728,0 81.57770178441018,7.919037646559951,0 81.58152229858219,7.919036080747984,0 81.58286618626916,7.920191036781397,0 81.58116431644663,7.921790088977868,0 81.57860768395564,7.923522607746253,0 81.57717611282278,7.925388849721161,0 81.57520234060679,7.926810578245869,0 81.5718364996784,7.927432094711065,0 81.56936778830783,7.926853965825884,0 81.56833819317754,7.925877458145479,0 81.56640617178425,7.92525448097375,0 81.56371791885175,7.926898796946874,0 81.56205859189642,7.928764316660642,0 81.56116150491833,7.930496226601415,0 81.56053360425017,7.93245020541045,0 81.56102965158969,7.935107664082333,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="0A03FFE04B3C67E23CAB">
+		<name>Yala_Zone</name>
+		<description><![CDATA[<div>District: Hambantota<br></div>]]></description>
+		<LookAt>
+			<longitude>81.37856479914917</longitude>
+			<latitude>6.276540400176965</latitude>
+			<altitude>26.85002128158396</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>839.6807582072508</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0A90B1707D3C67D81326</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						81.37917944020711,6.277890007745849,0 81.37891783932096,6.277560581511966,0 81.37877190793596,6.277190635113481,0 81.37841307188205,6.27677416859447,0 81.37817484134847,6.276497610485257,0 81.37843753512176,6.276082465906787,0 81.37831026893097,6.275885117567661,0 81.37890727838455,6.275211717126728,0 81.37924073303192,6.274944674313203,0 81.38084655709461,6.2761978995572,0 81.37917944020711,6.277890007745849,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+</Document>
+</kml>
